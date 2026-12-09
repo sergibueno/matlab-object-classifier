@@ -1,0 +1,11 @@
+# MATLAB
+*.asv
+*.m~
+*.mex*
+slprj/
+resultats/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
